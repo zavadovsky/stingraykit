@@ -313,7 +313,10 @@ namespace stingray
 		void insert(InputIterator first, InputIterator last)
 		{
 			while (first != last)
-				insert(*(first++));
+			{
+				insert(*first);
+				++first;
+			}
 		}
 
 		void insert(std::initializer_list<value_type> list)
